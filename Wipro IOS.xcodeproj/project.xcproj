@@ -469,7 +469,9 @@
           ],
         },
       ],
-    }, {
+    },
+    { "kind": "folder", "path": "structandclass", "target-membership": [ "structandclass" ] },
+    {
       "kind": "group",
       "name": "Products",
       "children": [
@@ -518,6 +520,7 @@
         { "path": "<PRODUCTS>/lab-10bUITests.xctest", "id": "EC00005130B0000000000014", "type": "wrapper.cfbundle", "index": false },
         { "path": "<PRODUCTS>/RupeeWise.app", "id": "EC00006A30B0000000000001", "type": "wrapper.application", "index": false },
         { "path": "<PRODUCTS>/RupeeWiseTests.xctest", "id": "EC00006A30B0000000000002", "type": "wrapper.cfbundle", "index": false },
+        { "path": "<PRODUCTS>/structandclass", "id": "ECCB789F30C07AE3000D2644", "type": "compiled.mach-o.executable", "index": false },
       ],
     },
   ],
@@ -1947,6 +1950,29 @@
         "SWIFT_VERSION": "5.0",
         "TARGETED_DEVICE_FAMILY": "1,2",
         "TEST_TARGET_NAME": "lab-10b",
+      },
+    }, {
+      "name": "structandclass",
+      "id": "ECCB789E30C07AE3000D2644",
+      "product": "Products/structandclass",
+      "product-type": "tool",
+      "build-phases": [
+        "compile-sources",
+        "frameworks",
+        {
+          "kind": "copy",
+          "name": "Copy Files",
+          "relative-path": "/usr/share/man/man1/",
+          "scope": "install",
+        },
+      ],
+      "build-settings": {
+        "CODE_SIGN_STYLE": "Automatic",
+        "PRODUCT_NAME": "$(TARGET_NAME)",
+        "SDKROOT": "macosx",
+        "SWIFT_APPROACHABLE_CONCURRENCY": "YES",
+        "SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY": "YES",
+        "SWIFT_VERSION": "5.0",
       },
     },
   ],

@@ -372,6 +372,11 @@
 			<key>orderHint</key>
 			<integer>45</integer>
 		</dict>
+		<key>structandclass.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>orderHint</key>
+			<integer>47</integer>
+		</dict>
 		<key>task-1.xcscheme_^#shared#^_</key>
 		<dict>
 			<key>orderHint</key>
