@@ -27,7 +27,6 @@ enum ExpenseCategory: String, Codable, CaseIterable, Identifiable {
     /// Unique identifier for SwiftUI lists and ForEach
     var id: String { rawValue }
 
-    /// SF Symbol icon name for each category
     var iconName: String {
         switch self {
         case .foodAndDining:      return "fork.knife"
@@ -44,7 +43,7 @@ enum ExpenseCategory: String, Codable, CaseIterable, Identifiable {
         }
     }
 
-    /// Display color for each category, used in charts and icons
+  
     var color: Color {
         switch self {
         case .foodAndDining:      return Color(red: 0.95, green: 0.55, blue: 0.35)  // Warm orange
